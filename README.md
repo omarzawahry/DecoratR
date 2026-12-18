@@ -158,9 +158,7 @@ services.Decorate<IOrderService>()
 
 ## Keyed Services
 
-**Note**: Keyed services require .NET 8.0 or later. This feature is not available when targeting .NET 6.0 or 7.0.
-
-DecoratR fully supports .NET 8+ keyed services, allowing you to create different decorator chains for the same service type:
+DecoratR fully supports keyed services, allowing you to create different decorator chains for the same service type:
 
 ```csharp
 // Different configurations for different contexts
@@ -422,9 +420,9 @@ public void DecoratorChain_CanBeTestedInIsolation()
 
 ## Requirements
 
-- .NET 6.0 or later
+- .NET 8.0 or later
 
-**Note**: Keyed services are only available in .NET 8.0 or later. If you're using .NET 6.0 or 7.0, you can only use the regular (non-keyed) decoration features.
+**Note**: DecoratR 2.0 dropped support for .NET 6.0 and 7.0. If you need those, use DecoratR 1.x.
 
 ## Contributing
 
