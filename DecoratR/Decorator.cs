@@ -17,7 +17,6 @@ public static class DecoratorServiceCollectionExtensions
         this IServiceCollection services) where TService : class =>
         new DecorationBuilder<TService>(services);
 
-#if NET8_0_OR_GREATER
     /// <summary>
     /// Begins decoration configuration for the specified keyed service type.
     /// </summary>
@@ -28,5 +27,4 @@ public static class DecoratorServiceCollectionExtensions
     public static IDecorationBuilder<TService> Decorate<TService>(
         this IServiceCollection services, object serviceKey) where TService : class =>
         new DecorationBuilder<TService>(services, serviceKey);
-#endif
 }
